@@ -240,8 +240,11 @@ udgives løbende:
 | 2026 |     8 |             40888 | 1180666 |ny|
 | 2026 |     9 |            0 | 1180666 ||
 | 2026 |     10 |         97397 | 1278063 |ny|
+| 2026 |     11 |         0 | 1278063 |ny|
 
-_(Opdateret 10. november 2026)_
+Markeringerne `ny` og `ændret` er i forhold til data fra oktober 2026.
+_(Opdateret 2. december 2026)_
+
 
 2024-vurderingerne er der slet ikke.
 
